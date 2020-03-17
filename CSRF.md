@@ -26,7 +26,11 @@ If you want to chain a GET CSRF and a POST CSRF in the same request you can do s
 ```  
   <img src="CSRFGET" onerror="document.forms[0].submit()";></img>
 ```
+**Ignoring referer**
 
+Add the following the HTML
+
+`<meta name="referrer" content="never">`
 
 ## JSON
 
