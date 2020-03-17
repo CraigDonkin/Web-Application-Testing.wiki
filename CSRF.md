@@ -32,6 +32,15 @@ Add the following the HTML
 
 `<meta name="referrer" content="never">`
 
+**Broken Referer check **
+
+Add the following to the Script block in the HTML if the referer is just checking that the domain name is part of the referer header:
+
+```
+	history.pushState("", "", "/?DOMAINNAME")
+```
+
+
 ## JSON
 
 - Often stops CSRF from occuring due to browser protections
