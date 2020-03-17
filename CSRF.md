@@ -43,3 +43,7 @@ jsonreq();
 ```
 
 - Exploitation will depend on the JSON parser 
+
+### Burp Tips
+
+* Can click the options button to include things like auto posting form, change it to multi part etc
