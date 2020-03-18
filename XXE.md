@@ -98,6 +98,11 @@
 ]>
 <data>&a4;</data>
 ```
+### Xinclude
+
+```<foo xmlns:xi="http://www.w3.org/2001/XInclude">
+<xi:include parse="text" href="file:///etc/passwd"/></foo>```
+
 
 ### Resources
 
