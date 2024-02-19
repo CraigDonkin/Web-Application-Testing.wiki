@@ -3,4 +3,5 @@
 * https://github.com/projectdiscovery/katana - done
 * https://github.com/xnl-h4ck3r/xnLinkFinder - done
 * https://github.com/xnl-h4ck3r/XnlReveal - done
-* Burp Bambdas
+* Burp Bambdas - https://github.com/PortSwigger/bambdas/tree/main/Proxy/HTTP
+* BChecks - https://github.com/PortSwigger/BChecks
