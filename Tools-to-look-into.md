@@ -3,3 +3,4 @@
 * https://github.com/projectdiscovery/katana - done
 * https://github.com/xnl-h4ck3r/xnLinkFinder - done
 * https://github.com/xnl-h4ck3r/XnlReveal - done
+* Burp Bambdas
