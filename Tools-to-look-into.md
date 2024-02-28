@@ -7,3 +7,4 @@
 * BChecks - https://github.com/PortSwigger/BChecks
 * Link Gopher - https://chromewebstore.google.com/detail/link-gopher/bpjdkodgnbfalgghnbeggfbfjpcfamkf 
 * Shortscan - https://github.com/bitquark/shortscan
+* https://github.com/InitRoot/BurpJSLinkFinder 
